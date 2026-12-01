@@ -1,0 +1,9 @@
+Architecture:        riscv64
+Byte Order:          Little Endian
+CPU(s):              64
+On-line CPU(s) list: 0-63
+NUMA node(s):        4
+NUMA node0 CPU(s):   0-7,16-23
+NUMA node1 CPU(s):   8-15,24-31
+NUMA node2 CPU(s):   32-39,48-55
+NUMA node3 CPU(s):   40-47,56-63

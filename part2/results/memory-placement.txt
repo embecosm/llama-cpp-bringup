@@ -1,0 +1,8 @@
+run 1, memory on node 0: 5.05 GB/s (check 45)
+run 1, memory on node 1: 4.65 GB/s (check 45)
+run 1, memory on node 2: 5.18 GB/s (check 45)
+run 1, memory on node 3: 4.80 GB/s (check 45)
+run 2, memory on node 0: 5.04 GB/s (check 45)
+run 2, memory on node 1: 4.66 GB/s (check 45)
+run 2, memory on node 2: 5.20 GB/s (check 45)
+run 2, memory on node 3: 4.87 GB/s (check 45)

@@ -1,0 +1,10 @@
+$ ./add-scalar
+c[10] = 30.000000
+$ ./add-rvv1
+Illegal instruction (core dumped)
+$ objdump -d add-rvv1 | grep -m1 vsetvli
+10470: 0d0077d7 vsetvli a5,zero,e32,m1,ta,ma
+
+Built with GCC 15.3.1:
+gcc -O3 -march=rv64gc -mabi=lp64d add.c -o add-scalar
+gcc -O3 -march=rv64gcv -mabi=lp64d add.c -o add-rvv1
